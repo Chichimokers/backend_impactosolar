@@ -1,6 +1,8 @@
 import sys
 import os
 
+import utils.transport
+import utils.session
 print("--- Información del Entorno Python ---")
 print(f"Ejecutable de Python: {sys.executable}")
 print(f"Prefijo (sys.prefix): {sys.prefix}")
